@@ -1,0 +1,41 @@
+.favorites-page{
+    margin-top: 60px;
+}
+.favourites-msg, .no-favorites{
+    text-align: center;
+    color: #d0d8e0;
+    font-size: 1.5rem;
+    font-weight: bold;
+  
+}
+.no-favorites{
+    margin-top: 75px;
+}
+.back-btn2{
+    padding: 10px 30px;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+    margin-bottom: 3px;
+    background-color: #0355a7a4;
+    color: #d0d8e0;
+    margin-left: 3.6%;
+    justify-content: center;
+    margin-top: 10px;
+}
+.back-btn2:hover{
+    cursor: pointer;
+    background-color: #0355a758;
+    transform: translateY(1px);
+    transition: 0.2s ease;
+}
+
+@media (max-width: 768px) {
+    .back-btn2 {
+      width: 30%;
+      margin-left: auto;
+      margin-right: auto;
+      display: block;
+    }
+  }
+  
